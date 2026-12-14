@@ -9,18 +9,18 @@ class generator;
    
   endfunction
   
-  task start;
-    fork
-      begin
+  virtual task start;
+//     fork
+       
         for(int i=0; i<no_of_transaction; i++) begin
           assert(tx.randomize());
           data2send = new tx;
-          data2send.loc("generator");
+          data2send.print("generator");
           gen2rd.put(data2send);
           gen2wr.put(data2send);
         end
-      end
-    join_none
+       
+//     join_none
   endtask
   
 endclass
