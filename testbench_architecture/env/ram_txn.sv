@@ -10,9 +10,9 @@ class ram_txn;
   
   
   
-  function void print(string msg ="BLANK");
+  virtual function void print(string msg ="BLANK");
     $display("=============================");
-    $display("Packets as in : %0s",msg );
+    $display("Packets as in : %0s at %0t",msg, $time );
     $display("Packet address %0h",this);
     $display("Addr %0d",addr);
     $display("Rd_en %0d",rd_en);
@@ -22,9 +22,9 @@ class ram_txn;
  
   endfunction
   
-  function void loc(string msg ="BLANK");
+  virtual function void loc(string msg ="BLANK");
     $display("=============================");
-    $display("Packets as in : %0s",msg );
+     $display("Packets as in : %0s at %0t",msg, $time );
     $display("Packet address %0h",this);
  
   endfunction
