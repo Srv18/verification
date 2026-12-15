@@ -5,7 +5,7 @@ class test;
   
   function new(virtual ram_if r_if);
     this.r_if = r_if;
-    env_h = new(r_if,r_if,r_if);
+    env_h = new(r_if,r_if,r_if,r_if);
   endfunction
   
   virtual function void build();
