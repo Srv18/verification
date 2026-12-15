@@ -5,6 +5,7 @@ package env_pkg;
 `include "wr_drv.sv"
 `include "rd_drv.sv"
 `include "rd_mon.sv"
+`include "wr_mon.sv"
 `include "env.sv"
 
 endpackage
