@@ -24,7 +24,7 @@ drv_mp.rstn <= data2drv.rst_n;
   drv_mp.rstn <= 1;
 end
 begin
- 
+  @(drv_mp.drive_cb);
 drv_mp.drive_cb.en <= data2drv.en;
    repeat (data2drv.en_hold)@(drv_mp.drive_cb);
 end
