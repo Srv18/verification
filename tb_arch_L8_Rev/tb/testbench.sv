@@ -1,11 +1,9 @@
 // Code your testbench here
 // or browse Examples
-`include "ram_if.sv"
+include "ram_if.sv"
 
-`include "env_pkg.sv"
 `include "test_pkg.sv"
-import env_pkg::*;
-import test_pkg::*;
+ import test_pkg::*;
 
 
 
