@@ -1,3 +1,4 @@
+`include "env_pkg.sv"
 package test_pkg;
 import env_pkg::*;
 
