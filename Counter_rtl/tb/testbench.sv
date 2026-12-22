@@ -1,8 +1,10 @@
 `timescale 1ns / 1ps
-`include "env_pkg.sv"
+// `include "env_pkg.sv"
+//already present in test_pkg
+//everything shall be in test_pkg only and it shall be used
 `include "test_pkg.sv"
 `include "bus_if.sv"
-import env_pkg::*;
+// import env_pkg::*;
 import test_pkg::*;
 
 /*
